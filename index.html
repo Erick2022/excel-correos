@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+   .contenedor {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+   }
+   button {
+    margin: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+   }
+</style>
+<body>  
+<div class="contenedor">
+    <h2>Cargar Excel</h2>
+    <input type="file" id="excelFile">
+     <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+     <script src="script.js"></script>
+     <button onclick="obtenerCorreos()">Obtener correos</button>
+    <div id="resultado"></div>
+</div>
+   
+</body>
+</html>
